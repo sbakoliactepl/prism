@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PRISM - AI Review Prompt Generator</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>PRISM</h1>
+      <p class="subtitle">Pull Request Intelligent Safety Monitor</p>
+    </header>
+    
+    <div class="content">
+      <button id="generateBtn" class="generate-btn">
+        Generate AI Review Prompt
+      </button>
+      
+      <div id="status" class="status hidden"></div>
+      
+      <div class="textarea-container">
+        <label for="promptOutput">Generated Prompt:</label>
+        <textarea 
+          id="promptOutput" 
+          readonly 
+          placeholder="Click the button above to generate an AI review prompt from the current PR diff..."
+        ></textarea>
+        <button id="copyBtn" class="copy-btn hidden">Copy to Clipboard</button>
+      </div>
+    </div>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
+
